@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Sub2API API Key Ranking",
+  "version": "0.1.0",
+  "description": "在 Sub2API 管理端使用记录页面按 API Key 汇总排行。",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/admin/usage*",
+        "https://*/admin/usage*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "http://*/api/v1/*",
+    "https://*/api/v1/*"
+  ]
+}
